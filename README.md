@@ -154,7 +154,7 @@ The full list is in [docs/limitations.md](docs/limitations.md).
 
 - Every command in this README was run. The test suite (204 tests) passes on Python 3.13 here. It covers known matches and mappings on small fixtures, scoring weights and bands, blocking against a brute force comparison, error handling (missing columns, empty files, encodings, delimiters, bad numbers, bad options), the decision arithmetic and gates, repository hygiene (no long dashes, relative links resolve, every criterion described), and an end-to-end run of every command on the example that is compared byte for byte with the committed outputs.
 - The committed reports were produced by `examples/run_examples.py`, and a test confirms they match a fresh run.
-- The CI matrix covers Python 3.10 to 3.13. It was not run from this environment. Only 3.13 was used here.
+- The CI matrix covers Python 3.10 to 3.13 and passes on GitHub Actions. Only 3.13 was used for local runs.
 - The diagrams were rendered with the Mermaid CLI and checked by eye.
 - Facts about the outside world were checked with web searches on 11 November 2026, and paraphrased:
   - UK companies generally have to keep accounting records for at least six years: checked on GOV.UK guidance. This is general, has exceptions, and is not legal advice.
